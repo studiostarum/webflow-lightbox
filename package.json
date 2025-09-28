@@ -1,0 +1,29 @@
+{
+  "name": "webflow-lightbox",
+  "version": "1.1.0",
+  "description": "Modern Webflow Lightbox Script for YouTube and Vimeo videos",
+  "main": "modern-lightbox.js",
+  "scripts": {
+    "build": "echo 'No build step needed for vanilla JS'",
+    "test": "echo 'No tests specified'"
+  },
+  "keywords": [
+    "webflow",
+    "lightbox",
+    "youtube",
+    "vimeo",
+    "video",
+    "modern",
+    "javascript"
+  ],
+  "author": "Studio Starum",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/studiostarum/webflow-lightbox.git"
+  },
+  "bugs": {
+    "url": "https://github.com/studiostarum/webflow-lightbox/issues"
+  },
+  "homepage": "https://github.com/studiostarum/webflow-lightbox#readme"
+}
